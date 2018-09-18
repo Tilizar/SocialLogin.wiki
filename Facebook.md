@@ -4,7 +4,7 @@ Common (both explicit and implicit)
 
 Explicit
 
-* Provide some info to FacebookLoginActionImpl from facebook-explicit:
+* Provide some data to FacebookLoginActionImpl from facebook-explicit:
     * Facebook application Id (clientId)
     * Valid redirect URL (you need to configure it in your Facebook application settings)
     * _Optional:_ list of [Facebook permissions](https://developers.facebook.com/docs/facebook-login/permissions/)
