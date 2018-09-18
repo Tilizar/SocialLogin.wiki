@@ -11,6 +11,8 @@ Explicit
 
 Implicit
 
+* Call FacebookInitializer.init() in your Application's onCreate()
+
 * Create resources file inside res/values and add your Facebook application ID like is shown below:
 
 ```android
