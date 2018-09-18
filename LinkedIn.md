@@ -1,4 +1,4 @@
-Explicit
+### Explicit
 
 * Create LinkedIn application - https://www.linkedin.com/developer/apps
 * Provide some data to LinkedInLoginActionImpl:
