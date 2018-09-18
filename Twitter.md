@@ -1,4 +1,4 @@
-Implicit
+### Implicit
 
 * Create Twitter app - https://developer.twitter.com/en/apps
 * Call TwitterInitializer.init() in your Application's onCreate()
