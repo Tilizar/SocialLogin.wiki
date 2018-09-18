@@ -1,4 +1,4 @@
-Common (both explicit and implicit)
+### Common (both explicit and implicit)
 
 _Explicit and implicit types need same data_
 
