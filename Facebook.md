@@ -6,12 +6,12 @@ Explicit
 
 * Provide some info to FacebookLoginActionImpl from facebook-explicit:
     * Facebook application Id (clientId)
-    * Valid redirect URL (that you need to configure in your Facebook application settings)
-    * _Optional:_ list of Facebook read [permissions](https://developers.facebook.com/docs/facebook-login/permissions/)
+    * Valid redirect URL (you need to configure it in your Facebook application settings)
+    * _Optional:_ list of [Facebook permissions](https://developers.facebook.com/docs/facebook-login/permissions/)
 
 Implicit
 
-* Create resources file inside res/values and add your Facebook application ID like is shown below%
+* Create resources file inside res/values and add your Facebook application ID like is shown below:
 
 ```android
   <string name="facebook_app_id">{your-application-ID}</string>
