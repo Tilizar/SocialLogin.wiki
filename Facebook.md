@@ -1,15 +1,15 @@
-Common (both explicit and implicit)
+### Common (both explicit and implicit)
 
 * Create your Facebook application - https://developers.facebook.com/apps
 
-Explicit
+### Explicit
 
 * Provide some data to FacebookLoginActionImpl from facebook-explicit:
     * Facebook application Id (clientId)
     * Valid redirect URL (you need to configure it in your Facebook application settings)
     * _Optional:_ list of [Facebook permissions](https://developers.facebook.com/docs/facebook-login/permissions/)
 
-Implicit
+### Implicit
 
 * Call FacebookInitializer.init() in your Application's onCreate()
 
