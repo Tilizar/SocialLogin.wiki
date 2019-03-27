@@ -7,5 +7,5 @@
     * [LinkedIn](https://github.com/AndrewHeyO/SocialLogin/wiki/LinkedIn)
     * [Microsoft](https://github.com/AndrewHeyO/SocialLogin/wiki/Microsoft)
     * [Twitter](https://github.com/AndrewHeyO/SocialLogin/wiki/Twitter)
-    * [VK](https://github.com/AndrewHeyO/SocialLogin/wiki/VKontakte)
+    * [VK](https://github.com/AndrewHeyO/SocialLogin/wiki/VK)
     * [Yahoo](https://github.com/AndrewHeyO/SocialLogin/wiki/Yahoo)
