@@ -1,8 +1,11 @@
 * [Home](https://github.com/AndrewHeyO/SocialLogin/wiki)
 * Social networks:
+    * [Amazon](https://github.com/AndrewHeyO/SocialLogin/wiki/Amazon)
     * [Facebook](https://github.com/AndrewHeyO/SocialLogin/wiki/Facebook)
     * [Google](https://github.com/AndrewHeyO/SocialLogin/wiki/Google)
     * [Instagram](https://github.com/AndrewHeyO/SocialLogin/wiki/Instagram)
     * [LinkedIn](https://github.com/AndrewHeyO/SocialLogin/wiki/LinkedIn)
+    * [Microsoft](https://github.com/AndrewHeyO/SocialLogin/wiki/Microsoft)
     * [Twitter](https://github.com/AndrewHeyO/SocialLogin/wiki/Twitter)
-    * [VKontakte](https://github.com/AndrewHeyO/SocialLogin/wiki/VKontakte)
+    * [VK](https://github.com/AndrewHeyO/SocialLogin/wiki/VKontakte)
+    * [Yahoo](https://github.com/AndrewHeyO/SocialLogin/wiki/Yahoo)
